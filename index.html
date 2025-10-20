@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <title>Жаннурдың сайты</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #2b1055, #7597de);
+      color: #fff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+      padding: 15px 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      color: #ffffff;
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    p {
+      margin-top: 10px;
+      color: #dcdcdc;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    section {
+      background: rgba(255,255,255,0.1);
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 520px;
+      transition: transform 0.2s, background 0.3s;
+      backdrop-filter: blur(8px);
+    }
+
+    section:hover {
+      transform: scale(1.03);
+      background: rgba(255,255,255,0.15);
+    }
+
+    h2 {
+      color: #ffd966;
+    }
+
+    a {
+      display: inline-block;
+      margin: 8px;
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    img {
+      margin-top: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 25px;
+      font-size: 16px;
+      background: linear-gradient(90deg, #ff9900, #ff6600);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: linear-gradient(90deg, #ffcc00, #ff6600);
+      transform: scale(1.05);
+    }
+
+    input, textarea {
+      padding: 8px;
+      width: 80%;
+      margin: 5px 0;
+      border-radius: 5px;
+      border: none;
+      font-size: 15px;
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #ddd;
+    }
+
+    footer {
+      background: rgba(255,255,255,0.1);
+      padding: 10px;
+      font-size: 14px;
+      color: #ccc;
+      margin-top: 30px;
+      box-shadow: 0 -2px 8px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> 🌌 Жаннурдың сайты </h1>
+    <p>Ғарыш стиліндегі сүйкімді бет 😊</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Пайдалы сілтемелер</h2>
+      <p>
+        <a href="https://www.google.com" target="_blank">🔎 Google</a><br>
+        <a href="https://kk.wikipedia.org" target="_blank">📘 Wikipedia (қазақша)</a><br>
+        <a href="https://www.youtube.com" target="_blank">▶️ YouTube</a><br>
+        <a href="https://www.instagram.com" target="_blank">📸 Instagram</a><br>
+        <a href="https://kaspi.kz" target="_blank">💰 Kaspi.kz</a><br>
+        <a href="https://mail.google.com" target="_blank">📩 Gmail</a><br>
+        <a href="https://openai.com" target="_blank">🤖 ChatGPT / OpenAI</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>Сурет</h2>
+      <img src="https://picsum.photos/400/250" alt="Интернеттен сурет">
+    </section>
+
+    <section>
+      <h2>Қосымша</h2>
+      <button onclick="alert('Сәлем, Жаннур! 🌟')">Мені бас!</button>
+    </section>
+
+    <section>
+      <h2>Байланыс</h2>
+      <p>📧 Email: <a href="mailto:zhanur@example.com">zhanur@example.com</a></p>
+      <p>📱 Телефон: <a href="tel:87477176869">+7 (747) 717-68-69</a></p>
+
+      <a href="tel:87477176869">
+        <button>📞 Байланыс</button>
+      </a>
+
+      <form onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Атыңыз" required><br>
+        <textarea id="message" placeholder="Хабарлама" required></textarea><br>
+        <button type="submit">Жіберу</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Жаннурдың сайты | Барлық құқықтар қорғалған 🌙
+  </footer>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const msg = document.getElementById("message").value;
+      alert(`Рахмет, ${name}! Хабарламаңыз жіберілді:\n"${msg}"`);
+      document.getElementById("name").value = "";
+      document.getElementById("message").value = "";
+    }
+  </script>
+
+</body>
+</html>
